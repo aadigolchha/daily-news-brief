@@ -1,0 +1,4 @@
+- Software engineering
+- AI and machine learning
+- Scientific breakthroughs
+- Notable open source releases
